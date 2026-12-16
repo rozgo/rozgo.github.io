@@ -656,7 +656,7 @@ a.stat:hover {
     transition: opacity 0.2s;
 }
 
-.clip.is-previewing .clip-media video {
+.is-previewing .clip-media video {
     opacity: 1;
 }
 
@@ -1125,6 +1125,36 @@ a.stat:hover {
 
 .page-head .hero-actions {
     margin-top: 24px;
+}
+
+.project-reel {
+    display: grid;
+    align-items: center;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 40px;
+    padding-bottom: 64px;
+}
+
+.chapter-link {
+    display: block;
+    text-decoration: none;
+}
+
+.chapter-link .label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.chapter-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 860px) {
+    .project-reel {
+        grid-template-columns: 1fr;
+        padding-block: 32px;
+        gap: 24px;
+    }
 }
 
 .figure {
