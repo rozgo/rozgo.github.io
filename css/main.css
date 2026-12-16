@@ -1481,6 +1481,7 @@ a.stat:hover {
 
 .lightbox-panel {
     width: min(1100px, 100%);
+    max-width: calc((100dvh - 142px) * 16 / 9);
 }
 
 .lightbox-frame {
@@ -1536,6 +1537,22 @@ a.stat:hover {
 
 body.has-lightbox {
     overflow: hidden;
+}
+
+@media (orientation: landscape) and (max-height: 600px) {
+    .lightbox {
+        padding: 6px;
+    }
+
+    .lightbox-panel {
+        max-width: calc((100dvh - 88px) * 16 / 9);
+    }
+
+    .lightbox-title {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
 }
 
 @media (max-width: 600px) {
